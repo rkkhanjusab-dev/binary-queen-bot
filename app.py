@@ -5,7 +5,7 @@ app = Flask(__name__)
 TOKEN = os.environ["BOT_TOKEN"]
 SECRET = os.environ["WEBHOOK_SECRET"]
 CHANNEL = os.environ.get("PUBLIC_CHANNEL", "https://t.me/TRADINGQUEEN7")
-YOUTUBE = os.environ.get("YOUTUBE_URL", "https://youtube.com/@tradingofficialqueen?si=j0RUzbNlvFP1MmvZ")
+YOUTUBE = os.environ.get("YOUTUBE ki_URL", "https://youtube.com/@tradingofficialqueen?si=j0RUzbNlvFP1MmvZ")
 REGISTER = os.environ.get("REGISTRATION_URL", "https://broker-qx.pro/sign-up/?lid=1260099")
 ADMIN = os.environ.get("ADMIN_URL", "https://t.me/TRADINGQUEEN7")
 API = f"https://api.telegram.org/bot{TOKEN}"
